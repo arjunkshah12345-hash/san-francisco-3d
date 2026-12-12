@@ -1,0 +1,64 @@
+*{box-sizing:border-box}
+body{margin:0;background:#102333;color:#fff;font:16px Arial,Helvetica,sans-serif}
+button,a{font:inherit;color:inherit;cursor:pointer;touch-action:manipulation}
+button{display:inline-flex;align-items:center;justify-content:center;gap:12px;border:none;color:inherit;background:transparent;padding:0}
+button:focus-visible,a:focus-visible{outline:3px solid #ffd5a2;outline-offset:4px}
+main{position:relative;isolation:isolate;display:flex;flex-direction:column;min-height:100vh;min-height:100svh;padding:0 5vw;overflow:hidden}
+#view,main:before{position:absolute;inset:0;height:100%;width:100%;object-fit:cover;z-index:-2}
+main:before{content:'';z-index:-1;background:linear-gradient(180deg,#03132466,transparent 25%,transparent 55%,#031523dd),linear-gradient(90deg,#051a2d77,transparent 69%)}
+header,footer,.brand,.arrows,.links,#strip{display:flex;align-items:center}
+header{padding:30px 0;gap:32px;font-weight:600;font-size:14px}
+.brand{margin-right:auto;font-size:24px;letter-spacing:-1.4px;font-weight:800}
+.brand span{font-weight:400;opacity:.8}
+.brand svg{width:49px;margin-right:10px}
+#get,.arrows button{border:1px solid #ffffff80;border-radius:36px;background:#10233324;backdrop-filter:blur(10px)}
+#get{padding:12px 20px}
+.hero{margin:auto 0;padding:6vh 0 7vh}
+.kicker,#count,#play span,#chapters button{font:12px ui-monospace,Menlo,monospace;letter-spacing:.09em;text-transform:uppercase}
+.kicker{display:flex;align-items:center;gap:13px}
+.kicker:before{content:'';width:32px;height:3px;background:#ff6542}
+h1{font-size:clamp(84px,min(10.5vw,16vh),196px);line-height:.87;letter-spacing:-.079em;margin:26px 0 38px -.05em}
+#play,#model{background:#ff603c;color:#140e0d;padding:18px 24px;border-radius:36px;font-weight:600;transition:background .25s}
+#play span{border-left:1px solid #43272161;padding:2px 0 2px 14px;margin-left:4px;letter-spacing:.02em}
+#play:hover,#model:hover{background:#ff8961}
+footer{border-top:1px solid #ffffff55;justify-content:space-between;gap:22px;padding:26px 0 34px}
+.caption{display:grid;gap:7px;min-width:172px}
+#count{color:#d8dfe6}
+#place{font-size:19px;letter-spacing:-.03em}
+#strip{gap:10px}
+#strip button{border-radius:5px;overflow:hidden;opacity:.67;transition:.25s}
+#strip img{width:min(7.9vw,138px);aspect-ratio:1.65;object-fit:cover}
+#strip [aria-pressed=true]{outline:2px solid white;outline-offset:3px;opacity:1}
+#strip button:hover{opacity:1;transform:translateY(-3px)}
+.arrows{gap:10px}
+.arrows button,.close{width:46px;height:46px;font-size:24px}
+.arrows button:hover,#get:hover,.close:hover{background:#ffffff30}
+dialog{background:#102332;color:white;border:1px solid #ffffff30;border-radius:16px;padding:36px;width:min(92%,540px);max-height:92dvh}
+dialog::backdrop{background:#051321c9;backdrop-filter:blur(12px)}
+.close{position:absolute;right:8px;top:8px;border-radius:50%}
+h2{font-size:36px;letter-spacing:-.05em;margin-bottom:12px}
+p,small{line-height:1.5;color:#d6e2ea}
+small{font-size:12px;display:block}
+.links{gap:22px;margin:22px 0;font-size:14px}
+#cinema{padding:0;width:min(96vw,1280px,136vh);background:#08151e}
+#cinema .close{background:#08151ebd;z-index:1}
+video{width:100%;display:block;aspect-ratio:16/9}
+#chapters{display:flex;gap:24px;padding:20px;overflow-x:auto}
+#chapters button{flex:none;color:#bfccd5;padding:6px 0;letter-spacing:.025em}
+#chapters [aria-current=true]{color:#ff8961}
+@media(max-width:850px){
+  #view{object-position:65% center}
+  header{padding:21px 0;gap:18px;font-size:13px}
+  .brand{font-size:20px}.brand svg{width:37px;margin-right:7px}
+  #get{padding:10px 13px;gap:7px}
+  .hero{margin:auto 0 0;padding:24vh 0 5vh}
+  h1{font-size:clamp(58px,18vw,108px);margin:20px 0 28px}
+  .kicker{font-size:10px}
+  footer{display:grid;grid-template-columns:1fr auto;gap:18px;padding:18px 0 28px}
+  #strip{grid-area:2/1/3/3;justify-content:space-between;gap:0}
+  #strip img{width:13.1vw;aspect-ratio:1.28}
+  .arrows button{width:40px;height:40px}
+  #play{font-size:14px;padding:15px 19px}
+  #info{padding:32px 22px}
+}
+@media(max-height:550px){.hero{padding:1vh 0 4vh}h1{font-size:min(64px,14vh);margin:14px 0 20px}header,footer{padding:12px 0}footer{display:flex}#strip{gap:8px}#strip img{width:min(8vw,96px);aspect-ratio:1.65}}

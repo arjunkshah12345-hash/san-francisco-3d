@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#132733">
+<title>San Francisco in 3D — Pacific Edition</title>
+<meta name="description" content="An open-source Blender model of San Francisco. Explore six renders, fly across the city and download the editable scene.">
+<link rel="stylesheet" href="site.css">
+<script defer src="site.js"></script>
+<main>
+  <img id="view" src="13.webp" alt="View along the Golden Gate Bridge at dusk" fetchpriority="high">
+  <header>
+    <div class="brand"><svg viewBox="0 0 60 40" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M1 30H59M13 39V2M18 39V2M42 39V2M47 39V2M13 7H18M13 16H18M13 24H18M42 7H47M42 16H47M42 24H47M1 23Q10 19 13 7M18 7Q30 37 42 7M47 7Q50 19 59 23"/></svg>SF<span>3D</span></div>
+    <button id="about">About</button>
+    <button id="get">Download <svg viewBox="0 0 24 24" width="18" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 2v13m-6-6 6 6 6-6M3 15v6h18v-6"/></svg></button>
+  </header>
+  <section class="hero">
+    <div class="kicker">Pacific edition &nbsp; / &nbsp; Blender 4.3</div>
+    <h1>San<br>Francisco</h1>
+    <button id="play"><svg width="13" viewBox="0 0 12 14" aria-hidden="true"><path fill="currentColor" d="M1 0v14l11-7z"/></svg> Watch flythrough <span>00:50</span></button>
+  </section>
+  <footer>
+    <div class="caption" aria-live="polite"><span id="count">01 / 06</span><strong id="place">Above the deck</strong></div>
+    <div id="strip" aria-label="Camera views"></div>
+    <div class="arrows"><button id="prev" aria-label="Previous view">←</button><button id="next" aria-label="Next view">→</button></div>
+  </footer>
+</main>
+<dialog id="info" aria-labelledby="heading">
+  <button class="close" aria-label="Close">×</button>
+  <div class="kicker">SF 3D &nbsp; / &nbsp; Pacific edition</div>
+  <h2 id="heading">The city model</h2>
+  <p>From Ocean Beach to the Bay Bridge, this aerial model combines mapped building footprints, elevation tiles and aerial photography with hand-built landmarks and procedural windows, traffic and lighting.</p>
+  <p>4.74 million faces, 15 still cameras and 10 animated passes. Heights and architectural details are approximate. No interiors.</p>
+  <button id="model">Download Blender scene</button>
+  <div class="links"><a href="flight.mp4" download>Film · MP4</a><a href="source.zip" download>Source · ZIP</a></div>
+  <small>Code: MIT. Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> (ODbL) via OpenFreeMap / OpenMapTiles. Imagery: USGS / USDA. Terrain: Mapzen / AWS Terrain Tiles. Sky: Poly Haven. Full credits in the source.</small>
+</dialog>
+<dialog id="cinema" aria-label="City flythrough">
+  <button class="close" aria-label="Close">×</button>
+  <video controls playsinline preload="none" poster="13.webp" src="flight.mp4" aria-label="San Francisco aerial tour with instrumental music"></video>
+  <nav id="chapters" aria-label="Jump to location"></nav>
+</dialog>
+</html>
